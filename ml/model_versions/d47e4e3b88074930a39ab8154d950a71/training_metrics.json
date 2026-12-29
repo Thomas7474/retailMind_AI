@@ -1,0 +1,82 @@
+{
+    "model_name": "Two-Stage XGBoost",
+    "date_range": {
+        "start": "2025-01-01",
+        "end": "2026-12-12"
+    },
+    "record_counts": {
+        "sales_records": 3459,
+        "products": 50,
+        "complete_daily_records": 35169,
+        "feature_records": 33769,
+        "training": 30969,
+        "validation": 1400,
+        "testing": 1400
+    },
+    "forecast_metrics": {
+        "baseline_lag_7": {
+            "mae": 1.098,
+            "rmse": 3.444,
+            "wape": 172.12
+        },
+        "expected_demand": {
+            "mae": 0.76,
+            "rmse": 2.536,
+            "wape": 119.14
+        },
+        "hard_threshold": {
+            "mae": 0.644,
+            "rmse": 2.709,
+            "wape": 100.95
+        }
+    },
+    "classifier_metrics": {
+        "accuracy": 0.7779,
+        "precision": 0.357,
+        "recall": 0.7947,
+        "f1": 0.4927,
+        "roc_auc": 0.8713
+    },
+    "thresholds": {
+        "best_f1_threshold": 0.15000000000000002,
+        "best_mae_threshold": 0.6500000000000001
+    },
+    "feature_importance": [
+        {
+            "feature": "day",
+            "importance": 0.42650020122528076
+        },
+        {
+            "feature": "lag_14",
+            "importance": 0.29026997089385986
+        },
+        {
+            "feature": "product_id",
+            "importance": 0.07477971166372299
+        },
+        {
+            "feature": "rolling_mean_7",
+            "importance": 0.04516884684562683
+        },
+        {
+            "feature": "lag_28",
+            "importance": 0.03929619491100311
+        },
+        {
+            "feature": "lag_1",
+            "importance": 0.0367848202586174
+        },
+        {
+            "feature": "rolling_mean_28",
+            "importance": 0.03151716664433479
+        },
+        {
+            "feature": "day_of_week",
+            "importance": 0.02848106436431408
+        },
+        {
+            "feature": "lag_7",
+            "importance": 0.027201950550079346
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "model_name": "Two-Stage XGBoost",
+    "date_range": {
+        "start": "2025-01-01",
+        "end": "2026-12-12"
+    },
+    "record_counts": {
+        "sales_records": 3459,
+        "products": 50,
+        "complete_daily_records": 35169,
+        "feature_records": 33769,
+        "training": 30969,
+        "validation": 1400,
+        "testing": 1400
+    },
+    "forecast_metrics": {
+        "baseline_lag_7": {
+            "mae": 1.098,
+            "rmse": 3.444,
+            "wape": 172.12
+        },
+        "expected_demand": {
+            "mae": 0.748,
+            "rmse": 2.518,
+            "wape": 117.24
+        },
+        "hard_threshold": {
+            "mae": 0.654,
+            "rmse": 2.589,
+            "wape": 102.46
+        }
+    },
+    "classifier_metrics": {
+        "accuracy": 0.7921,
+        "precision": 0.3741,
+        "recall": 0.7895,
+        "f1": 0.5076,
+        "roc_auc": 0.8793
+    },
+    "thresholds": {
+        "best_f1_threshold": 0.15000000000000002,
+        "best_mae_threshold": 0.5500000000000002
+    },
+    "feature_importance": [
+        {
+            "feature": "day",
+            "importance": 0.41973885893821716
+        },
+        {
+            "feature": "lag_14",
+            "importance": 0.31217825412750244
+        },
+        {
+            "feature": "product_id",
+            "importance": 0.06714431941509247
+        },
+        {
+            "feature": "rolling_mean_7",
+            "importance": 0.047759268432855606
+        },
+        {
+            "feature": "lag_28",
+            "importance": 0.035125479102134705
+        },
+        {
+            "feature": "rolling_mean_28",
+            "importance": 0.030925825238227844
+        },
+        {
+            "feature": "lag_1",
+            "importance": 0.030547291040420532
+        },
+        {
+            "feature": "lag_7",
+            "importance": 0.029254738241434097
+        },
+        {
+            "feature": "day_of_week",
+            "importance": 0.02732597477734089
+        }
+    ]
+}
